@@ -2,103 +2,168 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <title>Giới thiệu bản thân</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hồ sơ cá nhân</title>
 </head>
+
 <body>
 
-    <h1>Giới thiệu bản thân</h1>
-    <p>Xin chào! Mình là Hùng, hiện đang là sinh viên.</p>
+    <!-- Phần đầu trang -->
+    <header class="header">
+        <h1>Xin chào, mình là [Tên của bạn]</h1>
+        <p>Chào mừng đến với trang cá nhân của mình!</p>
+    </header>
 
-    <hr>
+    <!-- Menu điều hướng -->
+    <nav class="navbar">
+        <h2>Mục lục</h2>
+        <ul>
+            <li><a href="#gioi-thieu">Giới thiệu</a></li>
+            <li><a href="#so-thich">Sở thích</a></li>
+            <li><a href="#lich-hoc">Lịch học</a></li>
+            <li><a href="#lien-he">Liên hệ</a></li>
+        </ul>
+    </nav>
 
-    <h2>Mục lục</h2>
-    <ul>
-        <li><a href="#gioithieu">Giới thiệu</a></li>
-        <li><a href="#sothich">Sở thích</a></li>
-        <li><a href="#lichhoc">Lịch học</a></li>
-        <li><a href="#lienhe">Liên hệ</a></li>
-    </ul>
+    <!-- Nội dung chính -->
+    <main class="main-content">
 
-    <hr>
+        <!-- Giới thiệu -->
+        <section id="gioi-thieu" class="intro">
+            <h2>Giới thiệu bản thân</h2>
 
-    <h2 id="gioithieu">1. Giới thiệu</h2>
+            <p>
+                Mình là [Tên của bạn], hiện đang học tập
+                và tìm hiểu về lập trình web.
+            </p>
 
-    <p>
-        Mình là Hùng, hiện đang là sinh viên.
-        Mình thích học hỏi những điều mới và khám phá công nghệ.
-    </p>
+            <p>
+                Mục tiêu của mình là trở thành
+                một lập trình viên trong tương lai.
+            </p>
 
-    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400"
-         alt="Góc học tập" width="300">
+            <img
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400"
+                alt="Góc học tập của mình"
+                width="300"
+            >
 
-    <p>
-        <a href="https://developer.mozilla.org/vi/" target="_blank">
-            Tài liệu học HTML
-        </a>
-    </p>
+            <p>
+                <a href="https://developer.mozilla.org/vi/" target="_blank" rel="noopener noreferrer">
+                    Tài liệu học lập trình
+                </a>
+            </p>
+        </section>
 
-    <hr>
+        <!-- Sở thích -->
+        <section id="so-thich" class="hobbies">
+            <h2>Sở thích của mình</h2>
 
-    <h2 id="sothich">2. Sở thích</h2>
+            <ul class="hobby-list">
+                <li>Nghe nhạc</li>
+                <li>Đọc sách</li>
+                <li>Chơi thể thao</li>
+                <li>Học lập trình</li>
+            </ul>
+        </section>
 
-    <ul>
-        <li>Đọc sách</li>
-        <li>Nghe nhạc</li>
-        <li>Chơi thể thao</li>
-        <li>Học lập trình</li>
-    </ul>
+        <!-- Lịch học -->
+        <section id="lich-hoc" class="schedule">
+            <h2>Lịch học trong tuần</h2>
 
-    <hr>
+            <table border="1" class="schedule-table">
+                <thead>
+                    <tr>
+                        <th>Thời gian</th>
+                        <th>Thứ Hai</th>
+                        <th>Thứ Ba</th>
+                        <th>Thứ Tư</th>
+                        <th>Thứ Năm</th>
+                        <th>Thứ Sáu</th>
+                    </tr>
+                </thead>
 
-    <h2 id="lichhoc">3. Lịch học</h2>
+                <tbody>
+                    <tr>
+                        <td>8:00 - 10:00</td>
+                        <td>Toán</td>
+                        <td>Tiếng Anh</td>
+                        <td>Văn</td>
+                        <td>Tin học</td>
+                        <td>Khoa học</td>
+                    </tr>
 
-    <table border="1">
-        <tr>
-            <th>Thời gian</th>
-            <th>Thứ Hai</th>
-            <th>Thứ Ba</th>
-            <th>Thứ Tư</th>
-        </tr>
+                    <tr>
+                        <td>10:00 - 12:00</td>
+                        <td>Tiếng Anh</td>
+                        <td>Lịch sử</td>
+                        <td>Toán</td>
+                        <td>Văn</td>
+                        <td>Thể dục</td>
+                    </tr>
 
-        <tr>
-            <td>8:00 - 10:00</td>
-            <td>Toán</td>
-            <td>Tiếng Anh</td>
-            <td>Văn</td>
-        </tr>
+                    <tr>
+                        <td>13:30 - 15:00</td>
+                        <td>Tin học</td>
+                        <td>Nghỉ</td>
+                        <td>Mỹ thuật</td>
+                        <td>Nghỉ</td>
+                        <td>Dự án cá nhân</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
 
-        <tr>
-            <td>10:00 - 12:00</td>
-            <td>Tin học</td>
-            <td>Lịch sử</td>
-            <td>Toán</td>
-        </tr>
-    </table>
+        <!-- Liên hệ -->
+        <section id="lien-he" class="contact">
+            <h2>Liên hệ với mình</h2>
 
-    <hr>
+            <p>Hãy để lại lời nhắn cho mình nhé!</p>
 
-    <h2 id="lienhe">4. Liên hệ</h2>
+            <form class="contact-form" action="#" method="get">
 
-    <form>
-        <label>Họ tên:</label>
-        <input type="text" name="name">
-        <br><br>
+                <label for="name">Họ tên:</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    required
+                >
 
-        <label>Email:</label>
-        <input type="email" name="email">
-        <br><br>
+                <br><br>
 
-        <label>Lời nhắn:</label>
-        <br>
-        <textarea name="message" rows="4" cols="30"></textarea>
-        <br><br>
+                <label for="email">Email:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                >
 
-        <button type="submit">Gửi</button>
-    </form>
+                <br><br>
 
-    <hr>
+                <label for="message">Lời nhắn:</label>
+                <br>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    cols="30"
+                    required
+                ></textarea>
 
-    <p>© Trang giới thiệu bản thân</p>
+                <br><br>
+
+                <button type="submit">Gửi lời nhắn</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Chân trang -->
+    <footer class="footer">
+        <p>Trang hồ sơ cá nhân của [Tên của bạn]</p>
+    </footer>
 
 </body>
 </html>
