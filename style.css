@@ -1,7 +1,7 @@
 
-/* =====================================
+/* =========================================
    1. CSS VARIABLES
-===================================== */
+========================================= */
 :root {
     --primary: #2563eb;
     --secondary: #7c3aed;
@@ -15,7 +15,10 @@
     --shadow: rgba(0, 0, 0, 0.08);
 }
 
-/* Chế độ tối */
+
+/* =========================================
+   2. DARK MODE
+========================================= */
 @media (prefers-color-scheme: dark) {
     :root {
         --primary: #60a5fa;
@@ -32,9 +35,9 @@
 }
 
 
-/* =====================================
-   2. RESET CSS
-===================================== */
+/* =========================================
+   3. RESET CSS
+========================================= */
 * {
     box-sizing: border-box;
 }
@@ -55,9 +58,9 @@ body {
 }
 
 
-/* =====================================
-   3. HEADER - HERO GRADIENT
-===================================== */
+/* =========================================
+   4. HEADER - HERO GRADIENT
+========================================= */
 .header {
     padding: 60px 20px;
 
@@ -85,9 +88,9 @@ body {
 }
 
 
-/* =====================================
-   4. NAVBAR - FLEXBOX
-===================================== */
+/* =========================================
+   5. NAVBAR - FLEXBOX
+========================================= */
 .navbar {
     display: flex;
 
@@ -135,9 +138,9 @@ body {
 }
 
 
-/* =====================================
-   5. MAIN CONTENT - CSS GRID
-===================================== */
+/* =========================================
+   6. MAIN CONTENT - CSS GRID
+========================================= */
 .main-content {
     display: grid;
 
@@ -175,25 +178,17 @@ body {
     color: var(--primary);
 }
 
-/* Giới thiệu chiếm toàn bộ chiều ngang */
-.intro {
-    grid-column: 1 / -1;
-}
-
-/* Dự án chiếm toàn bộ chiều ngang */
-.projects {
-    grid-column: 1 / -1;
-}
-
-/* Lịch học chiếm toàn bộ chiều ngang */
+/* Các section chiếm toàn bộ chiều ngang */
+.intro,
+.projects,
 .schedule {
     grid-column: 1 / -1;
 }
 
 
-/* =====================================
-   6. ẢNH ĐẠI DIỆN
-===================================== */
+/* =========================================
+   7. ẢNH ĐẠI DIỆN
+========================================= */
 .intro img {
     display: block;
 
@@ -206,9 +201,9 @@ body {
 }
 
 
-/* =====================================
-   7. SỞ THÍCH
-===================================== */
+/* =========================================
+   8. SỞ THÍCH
+========================================= */
 .hobby-list {
     padding-left: 25px;
 }
@@ -218,9 +213,9 @@ body {
 }
 
 
-/* =====================================
-   8. PROJECT GRID
-===================================== */
+/* =========================================
+   9. PROJECT GRID
+========================================= */
 .project-grid {
     display: grid;
 
@@ -241,6 +236,7 @@ body {
         box-shadow 0.25s ease;
 }
 
+/* Hover project */
 .project-card:hover {
     transform: translateY(-4px);
 
@@ -253,9 +249,9 @@ body {
 }
 
 
-/* =====================================
-   9. TABLE - LỊCH HỌC
-===================================== */
+/* =========================================
+   10. TABLE - LỊCH HỌC
+========================================= */
 .table-wrapper {
     width: 100%;
     overflow-x: auto;
@@ -288,9 +284,9 @@ body {
 }
 
 
-/* =====================================
-   10. FORM LIÊN HỆ
-===================================== */
+/* =========================================
+   11. FORM LIÊN HỆ
+========================================= */
 .contact-form {
     display: flex;
     flex-direction: column;
@@ -342,9 +338,9 @@ body {
 }
 
 
-/* =====================================
-   11. FOOTER
-===================================== */
+/* =========================================
+   12. FOOTER
+========================================= */
 .footer {
     margin-top: 25px;
     padding: 20px;
@@ -363,9 +359,9 @@ body {
 }
 
 
-/* =====================================
-   12. ANIMATION
-===================================== */
+/* =========================================
+   13. ANIMATION
+========================================= */
 @keyframes fadeIn {
     from {
         opacity: 0;
@@ -379,40 +375,12 @@ body {
 }
 
 
-/* =====================================
-   13. RESPONSIVE - TABLET
-===================================== */
-@media (min-width: 600px) {
-    .project-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
+/* =========================================
+   14. RESPONSIVE - MOBILE
+   Điện thoại: < 640px
+========================================= */
+@media (max-width: 639px) {
 
-
-/* =====================================
-   14. RESPONSIVE - DESKTOP
-===================================== */
-@media (min-width: 768px) {
-    .main-content {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .intro,
-    .projects,
-    .schedule {
-        grid-column: 1 / -1;
-    }
-
-    .project-grid {
-        grid-template-columns: repeat(3, 1fr);
-    }
-}
-
-
-/* =====================================
-   15. RESPONSIVE - MOBILE 375PX
-===================================== */
-@media (max-width: 400px) {
     body {
         padding: 10px;
     }
@@ -446,6 +414,7 @@ body {
     }
 
     .main-content {
+        grid-template-columns: 1fr;
         gap: 15px;
     }
 
@@ -468,5 +437,81 @@ body {
 
     .footer {
         font-size: 13px;
+    }
+}
+
+
+/* =========================================
+   15. RESPONSIVE - TABLET
+   Tablet: 768px - 1023px
+========================================= */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .main-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .intro,
+    .projects,
+    .schedule {
+        grid-column: 1 / -1;
+    }
+
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .navbar ul {
+        gap: 15px;
+    }
+}
+
+
+/* =========================================
+   16. RESPONSIVE - LAPTOP
+   Laptop: >= 1024px
+========================================= */
+@media (min-width: 1024px) {
+
+    body {
+        padding: 20px;
+    }
+
+    .main-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .intro,
+    .projects,
+    .schedule {
+        grid-column: 1 / -1;
+    }
+
+    .project-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .navbar ul {
+        gap: 20px;
+    }
+
+    .header h1 {
+        font-size: 36px;
     }
 }
