@@ -190,6 +190,59 @@ body {
     grid-column: 1 / -1;
 }
 
+/* Bảng breakpoint */
+.breakpoint {
+    grid-column: 1 / -1;
+    padding: 0 !important;
+    overflow: hidden;
+}
+
+.breakpoint-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    color: #f8fafc;
+    background: #0f172a;
+}
+
+.breakpoint-table th,
+.breakpoint-table td {
+    height: 70px;
+    padding: 12px 20px;
+    border: 1px solid #4b5563;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.breakpoint-table th {
+    height: 56px;
+    background: #1e293b;
+    color: #f8fafc;
+    font-size: 20px;
+}
+
+.breakpoint-table th:first-child,
+.breakpoint-table td:first-child {
+    width: 46%;
+}
+
+.breakpoint-table td {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.breakpoint-badge {
+    display: inline-block;
+    min-width: 96px;
+    padding: 5px 10px;
+    border: 1px solid #525c6b;
+    border-radius: 6px;
+    background: #334155;
+    color: #f8fafc;
+    font-size: 14px;
+    font-weight: 700;
+}
+
 
 /* =====================================
    6. ẢNH ĐẠI DIỆN
@@ -382,7 +435,7 @@ body {
 /* =====================================
    13. RESPONSIVE - TABLET
 ===================================== */
-@media (min-width: 600px) {
+@media (min-width: 768px) {
     .project-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -392,7 +445,7 @@ body {
 /* =====================================
    14. RESPONSIVE - DESKTOP
 ===================================== */
-@media (min-width: 768px) {
+@media (min-width: 1024px) {
     .main-content {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -410,9 +463,9 @@ body {
 
 
 /* =====================================
-   15. RESPONSIVE - MOBILE 375PX
+   15. RESPONSIVE - MOBILE
 ===================================== */
-@media (max-width: 400px) {
+@media (max-width: 640px) {
     body {
         padding: 10px;
     }
