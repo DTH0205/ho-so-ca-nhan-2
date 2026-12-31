@@ -1,0 +1,472 @@
+
+/* =====================================
+   1. CSS VARIABLES
+===================================== */
+:root {
+    --primary: #2563eb;
+    --secondary: #7c3aed;
+
+    --background: #f1f5f9;
+    --surface: #ffffff;
+
+    --text: #1e293b;
+    --border: #dde0f6;
+
+    --shadow: rgba(0, 0, 0, 0.08);
+}
+
+/* Chế độ tối */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary: #60a5fa;
+        --secondary: #a78bfa;
+
+        --background: #0f172a;
+        --surface: #1e293b;
+
+        --text: #f1f5f9;
+        --border: #475569;
+
+        --shadow: rgba(0, 0, 0, 0.3);
+    }
+}
+
+
+/* =====================================
+   2. RESET CSS
+===================================== */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+
+    background: var(--background);
+    color: var(--text);
+}
+
+
+/* =====================================
+   3. HEADER - HERO GRADIENT
+===================================== */
+.header {
+    padding: 60px 20px;
+
+    text-align: center;
+    color: white;
+
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+
+    border-radius: 15px;
+
+    animation: fadeIn 0.8s ease;
+}
+
+.header h1 {
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+.header p {
+    font-size: 18px;
+}
+
+
+/* =====================================
+   4. NAVBAR - FLEXBOX
+===================================== */
+.navbar {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+    padding: 15px 20px;
+    margin: 20px 0;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.navbar h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.navbar ul {
+    display: flex;
+
+    gap: 20px;
+    flex-wrap: wrap;
+
+    padding: 0;
+    margin: 0;
+
+    list-style: none;
+}
+
+.navbar a {
+    color: var(--text);
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: color 0.25s ease;
+}
+
+.navbar a:hover {
+    color: var(--primary);
+}
+
+
+/* =====================================
+   5. MAIN CONTENT - CSS GRID
+===================================== */
+.main-content {
+    display: grid;
+
+    grid-template-columns: 1fr;
+    gap: 20px;
+
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Các section */
+.main-content section {
+    padding: 25px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+    box-shadow: 0 3px 10px var(--shadow);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+/* Hiệu ứng hover */
+.main-content section:hover {
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 20px var(--shadow);
+}
+
+.main-content h2 {
+    color: var(--primary);
+}
+
+/* Giới thiệu chiếm toàn bộ chiều ngang */
+.intro {
+    grid-column: 1 / -1;
+}
+
+/* Dự án chiếm toàn bộ chiều ngang */
+.projects {
+    grid-column: 1 / -1;
+}
+
+/* Lịch học chiếm toàn bộ chiều ngang */
+.schedule {
+    grid-column: 1 / -1;
+}
+
+
+/* =====================================
+   6. ẢNH ĐẠI DIỆN
+===================================== */
+.intro img {
+    display: block;
+
+    max-width: 100%;
+    height: auto;
+
+    margin: 20px auto;
+
+    border-radius: 12px;
+}
+
+
+/* =====================================
+   7. SỞ THÍCH
+===================================== */
+.hobby-list {
+    padding-left: 25px;
+}
+
+.hobby-list li {
+    margin-bottom: 10px;
+}
+
+
+/* =====================================
+   8. PROJECT GRID
+===================================== */
+.project-grid {
+    display: grid;
+
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.project-card {
+    padding: 20px;
+
+    background: var(--background);
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow: 0 6px 15px var(--shadow);
+}
+
+.project-card h3 {
+    color: var(--primary);
+    margin-top: 0;
+}
+
+
+/* =====================================
+   9. TABLE - LỊCH HỌC
+===================================== */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.schedule-table {
+    width: 100%;
+
+    min-width: 600px;
+
+    border-collapse: collapse;
+}
+
+.schedule-table th,
+.schedule-table td {
+    padding: 12px;
+
+    text-align: center;
+
+    border: 1px solid var(--border);
+}
+
+.schedule-table th {
+    background: var(--primary);
+    color: white;
+}
+
+.schedule-table tr:nth-child(even) {
+    background: var(--background);
+}
+
+
+/* =====================================
+   10. FORM LIÊN HỆ
+===================================== */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form-group label {
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+
+    padding: 10px;
+
+    font-family: inherit;
+    font-size: 15px;
+
+    color: var(--text);
+    background: var(--background);
+
+    border: 1px solid var(--border);
+    border-radius: 6px;
+}
+
+.contact-form button {
+    padding: 12px 25px;
+
+    background: var(--primary);
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    transition: background 0.25s ease;
+}
+
+.contact-form button:hover {
+    background: var(--secondary);
+}
+
+
+/* =====================================
+   11. FOOTER
+===================================== */
+.footer {
+    margin-top: 25px;
+    padding: 20px;
+
+    text-align: center;
+
+    background: var(--surface);
+    color: var(--text);
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.footer p {
+    margin: 5px;
+}
+
+
+/* =====================================
+   12. ANIMATION
+===================================== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =====================================
+   13. RESPONSIVE - TABLET
+===================================== */
+@media (min-width: 600px) {
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* =====================================
+   14. RESPONSIVE - DESKTOP
+===================================== */
+@media (min-width: 768px) {
+    .main-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .intro,
+    .projects,
+    .schedule {
+        grid-column: 1 / -1;
+    }
+
+    .project-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+
+/* =====================================
+   15. RESPONSIVE - MOBILE 375PX
+===================================== */
+@media (max-width: 400px) {
+    body {
+        padding: 10px;
+    }
+
+    .header {
+        padding: 35px 12px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .header p {
+        font-size: 14px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+
+        padding: 12px;
+    }
+
+    .navbar ul {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+    }
+
+    .main-content {
+        gap: 15px;
+    }
+
+    .main-content section {
+        padding: 15px;
+    }
+
+    .main-content h2 {
+        font-size: 19px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .project-card {
+        padding: 15px;
+    }
+
+    .footer {
+        font-size: 13px;
+    }
+}

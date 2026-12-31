@@ -1,34 +1,40 @@
+
 <!DOCTYPE html>
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hồ sơ cá nhân</title>
+    <meta name="description" content="Trang hồ sơ cá nhân của Dương Thiện Hùng">
+    <title>Hồ sơ cá nhân - Dương Thiện Hùng</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Phần đầu trang -->
+    <!-- HEADER - HERO -->
     <header class="header">
         <h1>Xin chào, mình là Dương Thiện Hùng</h1>
         <p>Chào mừng đến với trang cá nhân của mình!</p>
     </header>
 
-    <!-- Menu điều hướng -->
+    <!-- NAVBAR -->
     <nav class="navbar">
         <h2>Mục lục</h2>
+
         <ul>
             <li><a href="#gioi-thieu">Giới thiệu</a></li>
             <li><a href="#so-thich">Sở thích</a></li>
+            <li><a href="#du-an">Dự án</a></li>
             <li><a href="#lich-hoc">Lịch học</a></li>
             <li><a href="#lien-he">Liên hệ</a></li>
         </ul>
     </nav>
 
-    <!-- Nội dung chính -->
+    <!-- MAIN CONTENT -->
     <main class="main-content">
 
-        <!-- Giới thiệu -->
+        <!-- GIỚI THIỆU -->
         <section id="gioi-thieu" class="intro">
             <h2>Giới thiệu bản thân</h2>
 
@@ -49,13 +55,15 @@
             >
 
             <p>
-                <a href="https://developer.mozilla.org/vi/" target="_blank" rel="noopener noreferrer">
+                <a href="https://developer.mozilla.org/vi/"
+                   target="_blank"
+                   rel="noopener noreferrer">
                     Tài liệu học lập trình
                 </a>
             </p>
         </section>
 
-        <!-- Sở thích -->
+        <!-- SỞ THÍCH -->
         <section id="so-thich" class="hobbies">
             <h2>Sở thích của mình</h2>
 
@@ -67,54 +75,91 @@
             </ul>
         </section>
 
-        <!-- Lịch học -->
+        <!-- DỰ ÁN -->
+        <section id="du-an" class="projects">
+            <h2>Dự án và học tập</h2>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+                    <h3>Trang hồ sơ cá nhân</h3>
+                    <p>
+                        Xây dựng trang web giới thiệu bản thân
+                        bằng HTML và CSS.
+                    </p>
+                </article>
+
+                <article class="project-card">
+                    <h3>Thực hành HTML & CSS</h3>
+                    <p>
+                        Tìm hiểu cấu trúc HTML, CSS,
+                        Flexbox và Grid.
+                    </p>
+                </article>
+
+                <article class="project-card">
+                    <h3>Tìm hiểu Git & GitHub</h3>
+                    <p>
+                        Thực hành quản lý mã nguồn,
+                        commit và push code.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- LỊCH HỌC -->
         <section id="lich-hoc" class="schedule">
             <h2>Lịch học trong tuần</h2>
 
-            <table border="1" class="schedule-table">
-                <thead>
-                    <tr>
-                        <th>Thời gian</th>
-                        <th>Thứ Hai</th>
-                        <th>Thứ Ba</th>
-                        <th>Thứ Tư</th>
-                        <th>Thứ Năm</th>
-                        <th>Thứ Sáu</th>
-                    </tr>
-                </thead>
+            <div class="table-wrapper">
+                <table class="schedule-table">
 
-                <tbody>
-                    <tr>
-                        <td>8:00 - 10:00</td>
-                        <td>Toán</td>
-                        <td>Tiếng Anh</td>
-                        <td>Văn</td>
-                        <td>Tin học</td>
-                        <td>Khoa học</td>
-                    </tr>
+                    <thead>
+                        <tr>
+                            <th>Thời gian</th>
+                            <th>Thứ Hai</th>
+                            <th>Thứ Ba</th>
+                            <th>Thứ Tư</th>
+                            <th>Thứ Năm</th>
+                            <th>Thứ Sáu</th>
+                        </tr>
+                    </thead>
 
-                    <tr>
-                        <td>10:00 - 12:00</td>
-                        <td>Tiếng Anh</td>
-                        <td>Lịch sử</td>
-                        <td>Toán</td>
-                        <td>Văn</td>
-                        <td>Thể dục</td>
-                    </tr>
+                    <tbody>
+                        <tr>
+                            <td>8:00 - 10:00</td>
+                            <td>Toán</td>
+                            <td>Tiếng Anh</td>
+                            <td>Văn</td>
+                            <td>Tin học</td>
+                            <td>Khoa học</td>
+                        </tr>
 
-                    <tr>
-                        <td>13:30 - 15:00</td>
-                        <td>Tin học</td>
-                        <td>Nghỉ</td>
-                        <td>Mỹ thuật</td>
-                        <td>Nghỉ</td>
-                        <td>Dự án cá nhân</td>
-                    </tr>
-                </tbody>
-            </table>
+                        <tr>
+                            <td>10:00 - 12:00</td>
+                            <td>Tiếng Anh</td>
+                            <td>Lịch sử</td>
+                            <td>Toán</td>
+                            <td>Văn</td>
+                            <td>Thể dục</td>
+                        </tr>
+
+                        <tr>
+                            <td>13:30 - 15:00</td>
+                            <td>Tin học</td>
+                            <td>Nghỉ</td>
+                            <td>Mỹ thuật</td>
+                            <td>Nghỉ</td>
+                            <td>Dự án cá nhân</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+            </div>
         </section>
 
-        <!-- Liên hệ -->
+        <!-- LIÊN HỆ -->
         <section id="lien-he" class="contact">
             <h2>Liên hệ với mình</h2>
 
@@ -122,47 +167,50 @@
 
             <form class="contact-form" action="#" method="get">
 
-                <label for="name">Họ tên:</label>
-                <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    required
-                >
+                <div class="form-group">
+                    <label for="name">Họ tên:</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Nhập họ tên"
+                        required
+                    >
+                </div>
 
-                <br><br>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Nhập email"
+                        required
+                    >
+                </div>
 
-                <label for="email">Email:</label>
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    required
-                >
-
-                <br><br>
-
-                <label for="message">Lời nhắn:</label>
-                <br>
-                <textarea
-                    id="message"
-                    name="message"
-                    rows="4"
-                    cols="30"
-                    required
-                ></textarea>
-
-                <br><br>
+                <div class="form-group">
+                    <label for="message">Lời nhắn:</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="4"
+                        placeholder="Nhập lời nhắn..."
+                        required
+                    ></textarea>
+                </div>
 
                 <button type="submit">Gửi lời nhắn</button>
+
             </form>
         </section>
 
     </main>
 
-    <!-- Chân trang -->
+    <!-- FOOTER -->
     <footer class="footer">
         <p>Trang hồ sơ cá nhân của Dương Thiện Hùng</p>
+        <p>&copy; 2026 - All Rights Reserved</p>
     </footer>
 
 </body>
